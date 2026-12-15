@@ -66,6 +66,7 @@ jobs:
           MAX_CHECK_NODES: ${{ github.event.inputs.max_nodes || '150' }}
           CHECK_RETRIES: '1'
           EDGE_PER_NODE: '3'
+          EDGE_HOSTS: "saas.sin.fan:443,cf.090227.xyz:443,cloudflare.182682.xyz:443,cf.877774.xyz:443,cf.0sm.com:443,cdn.664667.xyz:443,cdns.doon.eu.org:443,www.visa.com.sg:443,www.shopify.com:443,store.ubi.com:443,icook.tw:443,ip.sb:443,saas.sin.fan:8443,cf.090227.xyz:8443,cloudflare.182682.xyz:8443,cf.877774.xyz:8443,cf.0sm.com:8443,www.visa.com.sg:8443,www.shopify.com:8443,icook.tw:8443,ip.sb:8443"
           MIN_SUCCESS_RATIO: '0'
         run: python vpngate.py
 
